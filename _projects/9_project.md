@@ -1,4 +1,5 @@
 ---
+published: false # template demo: delete this line to show it
 layout: page
 title: project 9
 description: another project with an image 🎉

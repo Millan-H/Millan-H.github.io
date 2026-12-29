@@ -1,4 +1,5 @@
 ---
+published: false # template demo: delete this line to show it
 layout: cv
 permalink: /cv/
 title: CV

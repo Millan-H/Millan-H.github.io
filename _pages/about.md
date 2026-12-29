@@ -2,33 +2,29 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle:
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  image: prof_pic_bright.jpg # file in assets/img/
+  image_circular: false # set to true for a round photo
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # set to true to list papers marked with selected={true}
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true # set to true to list news items from the `_news` folder
+  scrollable: false # set to true to put the list in a scrolling box
+  limit: 3 # how many of the newest items to show; all of them are on the news page
 
 latest_posts:
-  enabled: true
+  enabled: false # set to true to list recent blog posts
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hi, I'm Millan Hamilton, a high schooler in Los Angeles, California. I currently do research on computational psycholinguistics, primarily focusing on sentence processing and the garden path effect. I also have done work in industry focusing on bot detection with [originality.ai](https://originality.ai) as a contract SWE after selling RealWrite, which is an auto-typer detection technology I developed with a friend, to them in 2025.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Beyond this, I'm interested in pure ML (RL, alignment/interp) and how it relates to human cognition. I'm also on my school's [FTC team 542](https://whitneyrobotics.org), where I manage our finances and co-direct IntelliKits, a program which has been able to distribute kits in the US, China, and Mexico.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Take a look at my [projects]({{ '/projects/' | relative_url }}) and [publications]({{ '/publications/' | relative_url }}). I'm always open to talking or working together, so feel free to email me.

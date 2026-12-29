@@ -1,4 +1,5 @@
 ---
+published: false # template demo: delete this line to show it
 layout: page
 permalink: /teaching/
 title: teaching

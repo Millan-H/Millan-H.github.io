@@ -1,4 +1,5 @@
 ---
+published: false # template demo: delete this line to show it
 layout: page
 title: project 3 with very long name
 description: a project that redirects to another website

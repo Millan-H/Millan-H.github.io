@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+date: 2025-11-26
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+RealWrite was acquired by [originality.ai](https://originality.ai) ([press release](https://www.einpresswire.com/article/895183069/two-high-school-coders-develop-advanced-anti-cheating-technology-and-earn-their-first-acquisition-with-originality-ai))
