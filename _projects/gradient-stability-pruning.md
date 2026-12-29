@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: Relative Gradient Stability Pruning
 description: Shrinking neural networks by tracking how their gradients behave over time

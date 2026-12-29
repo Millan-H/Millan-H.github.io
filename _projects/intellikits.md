@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: IntelliKits
 description: Co-leading a student robotics club's kit program, reaching the US, Mexico and China
